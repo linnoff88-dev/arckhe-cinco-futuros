@@ -21,7 +21,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 KIT = AQUI.parent
-UA = {"User-Agent": "Mozilla/5.0 (cinco-futuros coletor; +https://github.com/inematds/cinco-futuros)"}
+UA = {"User-Agent": "Mozilla/5.0 (cinco-futuros coletor; +https://github.com/linnoff88-dev/arckhe-cinco-futuros)"}
 csv.field_size_limit(10**9)
 
 URL = {
