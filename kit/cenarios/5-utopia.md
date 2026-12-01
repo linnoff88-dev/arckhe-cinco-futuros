@@ -20,5 +20,5 @@
 - **Específicas:**
   - **Aprender a delegar, revisar e verificar:** é a habilidade-mãe. *15 min: dê uma tarefa real à IA e confira cada parte.*
   - **Portfólio de projetos reais feitos com IA:** mostra o que você sabe fazer. *15 min: escolha o primeiro projeto pequeno.*
-  - **Participar dos comuns abertos:** código, dados, comunidades. *15 min: entre numa comunidade (o ARCKHé AI é aberto e grátis).*
+  - **Participar dos comuns abertos:** código, dados, comunidades. *15 min: entre numa comunidade (o ARCKHÉ AI é aberto e grátis).*
   - **Ensinar alguém:** quem ensina fixa e espalha o ganho. *15 min: mostre uma coisa de IA a alguém da família.*

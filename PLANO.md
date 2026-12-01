@@ -71,7 +71,7 @@ O repo `sobreviver-ia` já tem o kit de 14 dias, a IA e a Wikipedia offline, a a
 1. ✅ (23/10, 1ª versão) **Cenários com sinais medidos:** `kit/cenarios/*.md`, cada sinal com métrica, fonte, limiar e nível de confiança. Feito quando todo sinal tem fonte ou está marcado como "proposta".
 2. ✅ (23/10, 6 sinais automáticos, 8 testes) **Coletor:** `coleta.py` gera `sinais.md`. Feito quando os testes rodam com fixtures e há uma coleta real que dá certo.
 3. **Skills + agenda:** as skills diagnóstico, agenda, sinais e revisão. Feito quando uma pessoa de teste roda do zero e sai com perfil, agenda e termômetro.
-4. **Guia PT/EN/ES + portal + vídeo**, no padrão ARCKHé AI.
+4. **Guia PT/EN/ES + portal + vídeo**, no padrão ARCKHÉ AI.
 
 ## Regras
 - Cenário é hipótese, não previsão. Todo número leva fonte, e o que não tem fonte vai marcado como "não confirmado".
