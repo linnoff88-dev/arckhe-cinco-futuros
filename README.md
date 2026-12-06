@@ -1,4 +1,4 @@
-[![arckhe-cinco-futuros — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cinco-futuros/)
+[![arckhe-cinco-futuros — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cinco-futuros/guia/)
 
 # cinco-futuros
 
